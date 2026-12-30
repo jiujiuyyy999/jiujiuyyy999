@@ -13,7 +13,7 @@
 
 <p>
   <small>
-    <a href="mailto:jiujiuyyy999@163.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%23E58AA8" width="14" height="14" align="absmiddle" alt="Email" />&nbsp;jiujiuyyy999@163.com</a>
+    <a><img src="https://api.iconify.design/lucide/mail.svg?color=%23E58AA8" width="14" height="14" align="absmiddle" alt="Email" /></a>&nbsp;jiujiuyyy999@163.com
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a><img src="https://api.iconify.design/simple-icons/tencentqq.svg?color=%236EA8E5" width="14" height="14" align="absmiddle" alt="QQ" /></a>&nbsp;3130633491
     &nbsp;&nbsp;·&nbsp;&nbsp;

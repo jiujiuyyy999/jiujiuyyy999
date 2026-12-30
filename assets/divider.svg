@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="18" viewBox="0 0 800 18" fill="none">
+  <defs>
+    <linearGradient id="lineL" x1="0" y1="9" x2="352" y2="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8A5C2" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#F8A5C2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E58AA8" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="lineR" x1="448" y1="9" x2="800" y2="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E58AA8" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#F8A5C2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#B8A9DC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pinkMoon" x1="393" y1="2" x2="407" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB6D2"/>
+      <stop offset="55%" stop-color="#F48FB1"/>
+      <stop offset="100%" stop-color="#E0729A"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="8.4" width="352" height="1.2" rx="0.6" fill="url(#lineL)"/>
+  <rect x="448" y="8.4" width="352" height="1.2" rx="0.6" fill="url(#lineR)"/>
+  <!-- Outer tiny pink star dots -->
+  <circle cx="364" cy="9" r="1.2" fill="#F8A5C2" fill-opacity="0.75"/>
+  <circle cx="436" cy="9" r="1.2" fill="#F8A5C2" fill-opacity="0.75"/>
+  <!-- Left pink 4-point star -->
+  <path d="M380 4.5 L381.1 7.9 L384.5 9 L381.1 10.1 L380 13.5 L378.9 10.1 L375.5 9 L378.9 7.9 Z" fill="#F48FB1" fill-opacity="0.92"/>
+  <!-- Center pink crescent moon -->
+  <path d="M402.8 3.6 A5.6 5.6 0 1 0 404.8 13.2 A4.5 4.5 0 1 1 402.8 3.6 Z" fill="url(#pinkMoon)"/>
+  <!-- Tiny pink star nestled beside crescent -->
+  <path d="M405 5.4 L405.5 6.8 L406.9 7.3 L405.5 7.8 L405 9.2 L404.5 7.8 L403.1 7.3 L404.5 6.8 Z" fill="#FFB6D2"/>
+  <!-- Right pink 4-point star -->
+  <path d="M420 4.5 L421.1 7.9 L424.5 9 L421.1 10.1 L420 13.5 L418.9 10.1 L415.5 9 L418.9 7.9 Z" fill="#F48FB1" fill-opacity="0.92"/>
+</svg>
